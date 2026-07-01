@@ -7,8 +7,8 @@
 开发过程中使用了 Codex 辅助需求拆解、代码生成和测试。主要 Prompt、采用过的
 方案以及真实排错过程见
 [`AI Prompt 与问题解决记录.md`](AI%20Prompt%20与问题解决记录.md)。
-终端演示可参考 [`DEMO_RECORDING_SCRIPT.md`](DEMO_RECORDING_SCRIPT.md)。
-架构题的完整回答见 [`ARCHITECTURE_QA.md`](ARCHITECTURE_QA.md)。
+终端演示方式见本文第 2 节。
+架构题的完整回答见 [`架构题.md`](架构题.md)。
 
 ## 1. 当前实现
 
